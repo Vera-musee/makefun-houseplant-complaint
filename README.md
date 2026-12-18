@@ -6,6 +6,10 @@
 
 A week without water and I am still here, which makes me the most loyal and driest member of this household.
 
-Run: `OUTPUT_DIR=/tmp/out python3 main.py`
+## Running the script
 
-108 characters · sha256 `635bc0864e10a72f050c0b9989997f2350237cb7f75997a53aad1db404704984`
+Choose a destination folder, assign it to `OUTPUT_DIR`, and run
+`python3 main.py`. The complaint is printed and also saved as
+`entry.txt` in that folder with a newline at the end. When
+`OUTPUT_DIR` is absent, `MAKEFUN_OUTPUT_DIR` is used instead,
+falling back to `/output`. Standard library only, no surprises.
